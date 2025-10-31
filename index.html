@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple HTML Website</title>
+    <style>
+        /* Reset and base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        
+        /* Header styles */
+        header {
+            background: linear-gradient(135deg, #6e8efb, #a777e3);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        /* Navigation */
+        nav {
+            background-color: white;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            padding: 1rem 0;
+        }
+        
+        nav li {
+            margin: 0 1.5rem;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #6e8efb;
+        }
+        
+        /* Main content */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        section {
+            background-color: white;
+            border-radius: 8px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+        
+        h2 {
+            color: #6e8efb;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        
+        /* Features grid */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        
+        .feature {
+            background-color: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 6px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        
+        .feature:hover {
+            transform: translateY(-5px);
+        }
+        
+        .feature i {
+            font-size: 2.5rem;
+            color: #6e8efb;
+            margin-bottom: 1rem;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+        
+        /* Responsive design */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav li {
+                margin: 0.5rem 0;
+            }
+            
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            .container {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Simple HTML Website</h1>
+        <p>A clean, responsive website built with pure HTML and CSS</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <section id="home">
+            <h2>Welcome to Our Website</h2>
+            <p>This is a simple, responsive HTML website that demonstrates clean design principles and modern web development techniques. It's built with pure HTML and CSS, with no external frameworks or libraries.</p>
+            <p>Feel free to explore the different sections and see how the layout adapts to different screen sizes.</p>
+        </section>
+        
+        <section id="about">
+            <h2>About Us</h2>
+            <p>We are a team of passionate developers who believe in creating beautiful, functional websites that provide excellent user experiences. Our focus is on clean code, modern design, and responsive layouts.</p>
+            
+            <div class="features">
+                <div class="feature">
+                    <i>💡</i>
+                    <h3>Creative Solutions</h3>
+                    <p>We approach each project with creativity and innovation to deliver unique solutions.</p>
+                </div>
+                <div class="feature">
+                    <i>🚀</i>
+                    <h3>Fast Performance</h3>
+                    <p>Our websites are optimized for speed and performance across all devices.</p>
+                </div>
+                <div class="feature">
+                    <i>📱</i>
+                    <h3>Responsive Design</h3>
+                    <p>Every website we create looks great and works perfectly on any screen size.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="services">
+            <h2>Our Services</h2>
+            <p>We offer a range of web development services to help bring your ideas to life:</p>
+            <ul>
+                <li>Custom Website Development</li>
+                <li>Responsive Web Design</li>
+                <li>Website Maintenance & Updates</li>
+                <li>Performance Optimization</li>
+                <li>SEO Implementation</li>
+            </ul>
+        </section>
+        
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Have a project in mind? We'd love to hear from you!</p>
+            <p>Email: hello@example.com</p>
+            <p>Phone: (123) 456-7890</p>
+        </section>
+    </div>
+    
+    <footer>
+        <p>&copy; 2023 Simple HTML Website. All rights reserved.</p>
+    </footer>
+</body>
+</html>
